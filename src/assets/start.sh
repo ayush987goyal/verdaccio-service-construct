@@ -1,11 +1,13 @@
 #!/bin/sh
+set -eu
 
-# Create htpasswd file from the secret
-echo $HTPASSWD > /verdaccio/conf/htpasswd
+# Populate htpasswd file from the Secrets Manager HTPASSWD environment variable when set
+if [ -n "${HTPASSWD:-}" ]; then
+  printf '%s\n' "$HTPASSWD" > /verdaccio/conf/htpasswd
+fi
 
-# Start Verdaccio. Ref: https://github.com/verdaccio/verdaccio/blob/v5.2.0/Dockerfile
-node -r ./.pnp.js \
-      $VERDACCIO_APPDIR/bin/verdaccio \
-      --config /verdaccio/conf/config.yaml \
-      --listen $VERDACCIO_PROTOCOL://0.0.0.0:$VERDACCIO_PORT \
-      "$@"
+# Start Verdaccio (matches upstream verdaccio/verdaccio:6 entrypoint/CMD)
+exec verdaccio \
+  --config /verdaccio/conf/config.yaml \
+  --listen "${VERDACCIO_PROTOCOL:-http}://${VERDACCIO_ADDRESS:-0.0.0.0}:${VERDACCIO_PORT:-4873}" \
+  "$@"

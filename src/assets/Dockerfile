@@ -1,8 +1,16 @@
-FROM verdaccio/verdaccio:5.2.0
+FROM verdaccio/verdaccio:6
 
-COPY ./config.yaml /verdaccio/conf/config.yaml
-COPY ./start.sh /verdaccio/start.sh
+ARG VERDACCIO_CONFIG_BASE64
 
-USER root
+# Copy startup script owned by the non-root Verdaccio user (UID 10001, GID 65533)
+COPY --chown=10001:65533 ./start.sh /verdaccio/start.sh
 
-CMD ["/bin/sh", "-c", "/verdaccio/start.sh"]
+# Run as the non-root Verdaccio user (UID 10001)
+USER 10001
+
+# Write the serialized Verdaccio config.yaml supplied via CDK Docker build args
+RUN if [ -n "$VERDACCIO_CONFIG_BASE64" ]; then \
+      printf '%s' "$VERDACCIO_CONFIG_BASE64" | base64 -d > /verdaccio/conf/config.yaml; \
+    fi
+
+CMD ["/bin/sh", "/verdaccio/start.sh"]
