@@ -4,6 +4,7 @@ const project = new awscdk.AwsCdkConstructLibrary({
   authorAddress: 'ayush987goyal@gmail.com',
   cdkVersion: '2.170.0',
   defaultReleaseBranch: 'main',
+  majorVersion: 2,
   packageManager: javascript.NodePackageManager.YARN_CLASSIC,
   jsiiVersion: '~5.9.0',
   typescriptVersion: '~5.9.0',
