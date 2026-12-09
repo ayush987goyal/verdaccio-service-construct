@@ -1,38 +1,33 @@
-const { awscdk } = require('projen');
+const { awscdk, javascript } = require('projen');
 const project = new awscdk.AwsCdkConstructLibrary({
   author: 'Ayush Goyal',
   authorAddress: 'ayush987goyal@gmail.com',
-  cdkVersion: '1.129.0',
+  cdkVersion: '2.170.0',
   defaultReleaseBranch: 'main',
+  packageManager: javascript.NodePackageManager.YARN_CLASSIC,
+  jsiiVersion: '~5.9.0',
+  typescriptVersion: '~5.9.0',
   projenUpgradeSecret: 'PROJEN_GITHUB_TOKEN',
 
   name: 'verdaccio-service-construct',
+  description: 'AWS CDK construct for deploying a Verdaccio private npm registry on ECS Fargate with EFS storage.',
   repositoryUrl: 'https://github.com/ayush987goyal/verdaccio-service-construct.git',
+  keywords: [
+    'cdk',
+    'aws-cdk',
+    'verdaccio',
+    'ecs',
+    'fargate',
+    'efs',
+    'npm-registry',
+  ],
 
-  cdkDependencies: [
-    '@aws-cdk/aws-certificatemanager',
-    '@aws-cdk/aws-ec2',
-    '@aws-cdk/aws-ecs',
-    '@aws-cdk/aws-ecs-patterns',
-    '@aws-cdk/aws-efs',
-    '@aws-cdk/aws-elasticloadbalancingv2',
-    '@aws-cdk/aws-route53',
-    '@aws-cdk/aws-route53-targets',
-    '@aws-cdk/aws-secretsmanager',
-    '@aws-cdk/core',
-  ],
-  deps: [
-    'yaml@^1.10.2',
-    '@types/yaml@^1.9.7',
-  ],
   bundledDeps: [
-    'yaml',
-    '@types/yaml',
+    'yaml@^2.8.0',
   ],
-  gitignore: [
-    'src/assets/config.yaml',
-  ],
-  workflowNodeVersion: '18.0.0',
+
+  minNodeVersion: '20.0.0',
+  workflowNodeVersion: '22.x',
 
   autoApproveOptions: {
     allowedUsernames: ['ayush987goyal'],
@@ -40,4 +35,11 @@ const project = new awscdk.AwsCdkConstructLibrary({
   },
   autoApproveUpgrades: true,
 });
+
+// Copy Docker assets into lib/assets so consumers installing the compiled package have them
+project.compileTask.exec(
+  'node -e "require(\'fs\').cpSync(\'src/assets\', \'lib/assets\', { recursive: true })"',
+);
+project.npmignore.addPatterns('!/lib/assets/**');
+
 project.synth();

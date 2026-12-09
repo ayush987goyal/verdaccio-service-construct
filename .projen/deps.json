@@ -1,23 +1,32 @@
 {
   "dependencies": [
     {
+      "name": "@stylistic/eslint-plugin",
+      "version": "^2",
+      "type": "build"
+    },
+    {
       "name": "@types/jest",
-      "version": "^27",
       "type": "build"
     },
     {
       "name": "@types/node",
-      "version": "^16 <= 16.18.78",
+      "version": "^20",
       "type": "build"
     },
     {
       "name": "@typescript-eslint/eslint-plugin",
-      "version": "^6",
+      "version": "^8",
       "type": "build"
     },
     {
       "name": "@typescript-eslint/parser",
-      "version": "^6",
+      "version": "^8",
+      "type": "build"
+    },
+    {
+      "name": "commit-and-tag-version",
+      "version": "^13",
       "type": "build"
     },
     {
@@ -30,17 +39,16 @@
     },
     {
       "name": "eslint",
-      "version": "^8",
-      "type": "build"
-    },
-    {
-      "name": "jest-junit",
-      "version": "^15",
+      "version": "^9",
       "type": "build"
     },
     {
       "name": "jest",
-      "version": "^27",
+      "type": "build"
+    },
+    {
+      "name": "jest-junit",
+      "version": "^17",
       "type": "build"
     },
     {
@@ -49,6 +57,7 @@
     },
     {
       "name": "jsii-docgen",
+      "version": "^10.5.0",
       "type": "build"
     },
     {
@@ -57,12 +66,12 @@
     },
     {
       "name": "jsii-rosetta",
-      "version": "1.x",
+      "version": "~5.9.0",
       "type": "build"
     },
     {
       "name": "jsii",
-      "version": "1.x",
+      "version": "~5.9.0",
       "type": "build"
     },
     {
@@ -70,161 +79,28 @@
       "type": "build"
     },
     {
-      "name": "standard-version",
-      "version": "^9",
-      "type": "build"
-    },
-    {
       "name": "ts-jest",
-      "version": "^27",
       "type": "build"
     },
     {
       "name": "typescript",
+      "version": "~5.9.0",
       "type": "build"
     },
     {
-      "name": "@types/yaml",
-      "type": "bundled"
-    },
-    {
       "name": "yaml",
+      "version": "^2.8.0",
       "type": "bundled"
     },
     {
-      "name": "@types/babel__traverse",
-      "version": "7.18.2",
-      "type": "override"
-    },
-    {
-      "name": "@types/prettier",
-      "version": "2.6.0",
-      "type": "override"
-    },
-    {
-      "name": "@aws-cdk/aws-certificatemanager",
-      "version": "^1.129.0",
-      "type": "peer"
-    },
-    {
-      "name": "@aws-cdk/aws-ec2",
-      "version": "^1.129.0",
-      "type": "peer"
-    },
-    {
-      "name": "@aws-cdk/aws-ecs-patterns",
-      "version": "^1.129.0",
-      "type": "peer"
-    },
-    {
-      "name": "@aws-cdk/aws-ecs",
-      "version": "^1.129.0",
-      "type": "peer"
-    },
-    {
-      "name": "@aws-cdk/aws-efs",
-      "version": "^1.129.0",
-      "type": "peer"
-    },
-    {
-      "name": "@aws-cdk/aws-elasticloadbalancingv2",
-      "version": "^1.129.0",
-      "type": "peer"
-    },
-    {
-      "name": "@aws-cdk/aws-route53-targets",
-      "version": "^1.129.0",
-      "type": "peer"
-    },
-    {
-      "name": "@aws-cdk/aws-route53",
-      "version": "^1.129.0",
-      "type": "peer"
-    },
-    {
-      "name": "@aws-cdk/aws-secretsmanager",
-      "version": "^1.129.0",
-      "type": "peer"
-    },
-    {
-      "name": "@aws-cdk/core",
-      "version": "^1.129.0",
+      "name": "aws-cdk-lib",
+      "version": "^2.170.0",
       "type": "peer"
     },
     {
       "name": "constructs",
-      "version": "^3.2.27",
+      "version": "^10.5.1",
       "type": "peer"
-    },
-    {
-      "name": "@aws-cdk/aws-certificatemanager",
-      "version": "^1.129.0",
-      "type": "runtime"
-    },
-    {
-      "name": "@aws-cdk/aws-ec2",
-      "version": "^1.129.0",
-      "type": "runtime"
-    },
-    {
-      "name": "@aws-cdk/aws-ecs-patterns",
-      "version": "^1.129.0",
-      "type": "runtime"
-    },
-    {
-      "name": "@aws-cdk/aws-ecs",
-      "version": "^1.129.0",
-      "type": "runtime"
-    },
-    {
-      "name": "@aws-cdk/aws-efs",
-      "version": "^1.129.0",
-      "type": "runtime"
-    },
-    {
-      "name": "@aws-cdk/aws-elasticloadbalancingv2",
-      "version": "^1.129.0",
-      "type": "runtime"
-    },
-    {
-      "name": "@aws-cdk/aws-route53-targets",
-      "version": "^1.129.0",
-      "type": "runtime"
-    },
-    {
-      "name": "@aws-cdk/aws-route53",
-      "version": "^1.129.0",
-      "type": "runtime"
-    },
-    {
-      "name": "@aws-cdk/aws-secretsmanager",
-      "version": "^1.129.0",
-      "type": "runtime"
-    },
-    {
-      "name": "@aws-cdk/core",
-      "version": "^1.129.0",
-      "type": "runtime"
-    },
-    {
-      "name": "@types/yaml",
-      "version": "^1.9.7",
-      "type": "runtime"
-    },
-    {
-      "name": "yaml",
-      "version": "^1.10.2",
-      "type": "runtime"
-    },
-    {
-      "name": "@aws-cdk/assert",
-      "version": "^1.129.0",
-      "type": "test"
-    },
-    {
-      "name": "@aws-cdk/assertions",
-      "version": "^1.129.0",
-      "type": "test"
     }
   ],
   "//": "~~ Generated by projen. To modify, edit .projenrc.js and run \"npx projen\"."
