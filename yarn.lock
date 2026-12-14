@@ -1655,9 +1655,9 @@ camelcase@^6.3.0:
   integrity sha512-Gmy6FhYlCY7uOElZUSbxo2UCDH8owEk996gkbrpsgGtrJLM3J7jGxl9Ic7Qwwj4ivOE5AWZWRMecDdF7hqGjFA==
 
 caniuse-lite@^1.0.30001826:
-  version "1.0.30001832"
-  resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001832.tgz#ef0b302c7724459d5090275426b31353e8a43ed0"
-  integrity sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==
+  version "1.0.30001833"
+  resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001833.tgz#3eae310a0d9eb5093ca468bb89b337c091e9f9ad"
+  integrity sha512-XJcnnYFV24XmwtjzSWuL0kXxIzVT7o7V3FQevoF/jfMn4AYLhr3FGXAzUwyS82mXyVW6X9i9rb4SgB/jUPPYFA==
 
 case@1.6.3, case@^1.6.3:
   version "1.6.3"
@@ -3612,9 +3612,9 @@ jsii-reflect@^1.143.0:
     yargs "^17.7.3"
 
 jsii-rosetta@~5.9.0:
-  version "5.9.79"
-  resolved "https://registry.yarnpkg.com/jsii-rosetta/-/jsii-rosetta-5.9.79.tgz#6d6197d6bc1e1dda329a9d07fab7b22101d8f1aa"
-  integrity sha512-Mnpe4fFuQlqwaP9vZOuTOLipRS2D7bp3m6p5WemNAvtX+IetOBFksbdrhFg9K2+M6QDxE+Zby/eghbIEhovsYQ==
+  version "5.9.80"
+  resolved "https://registry.yarnpkg.com/jsii-rosetta/-/jsii-rosetta-5.9.80.tgz#700687f3f3e9a2bdf933653f9fb64146744f6d6c"
+  integrity sha512-qr9+IlByShca2zZQJp8yWNgd9hybInWr2y07E/NjhactJSnly3rwtdtRo1QCiG1y9U5/GQWy4t+iGUVtS8fxKA==
   dependencies:
     "@jsii/check-node" "^1.143.0"
     "@jsii/spec" "^1.143.0"
@@ -3631,9 +3631,9 @@ jsii-rosetta@~5.9.0:
     yargs "^17.7.3"
 
 jsii@~5.9.0, jsii@~5.9.1:
-  version "5.9.64"
-  resolved "https://registry.yarnpkg.com/jsii/-/jsii-5.9.64.tgz#3c33fe2db16ff4537a78232ded1689f9673d1482"
-  integrity sha512-f/OdRXOhcwmkz/Xl9mfg45yWaUtN8u08FhHeaLZ6ONmn0+KRuofVqLSTQB5cZit0aWj114U7sLOXT8dyjuEY8w==
+  version "5.9.65"
+  resolved "https://registry.yarnpkg.com/jsii/-/jsii-5.9.65.tgz#41948a052fc2a50794bc0458d69eeeb4c5c2b208"
+  integrity sha512-O15UyapQrhMaYghbk4NghRpgp2tDxS6nEdb24iqKWS814xCrYuJhIbSc4KRhRIB6NKHg4dI/A6LKoHYmI6+p/A==
   dependencies:
     "@jsii/check-node" "1.143.0"
     "@jsii/spec" "1.143.0"
@@ -3883,9 +3883,9 @@ minimatch@^10.2.2:
     brace-expansion "^5.0.8"
 
 minimatch@^11.0.1:
-  version "11.0.12"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.12.tgz#39457022d518aa122861b4506288d7b26ea63eaa"
-  integrity sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==
+  version "11.0.13"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.13.tgz#71d15b63ab3c587fff66f3bbdd4cd23a7b80479d"
+  integrity sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==
   dependencies:
     "@isaacs/nonrecursive-glob-match" "^1.1.0"
     brace-expansion "^5.0.12"
@@ -4244,10 +4244,10 @@ pretty-format@30.5.1, pretty-format@^30.0.0:
     "@jest/schemas" "30.5.0"
     ansi-styles "^5.2.0"
 
-projen@^0.105.33:
-  version "0.105.33"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.33.tgz#2fe227e0e40f6fbcadfae00d914580a79aa2ac7c"
-  integrity sha512-uLwNNrQO5AiT6xYEdbOhJv5ZJIHJEWzQzA5zt43B3tL4KtUSTM+i4btA/n/Br1Zg1xuGUgwtfHHYn06/3a/+IA==
+projen@^0.105.35:
+  version "0.105.35"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.35.tgz#29fc8772af644ab9225b67cdd5834ad7dd3e5503"
+  integrity sha512-QsxpEkJdWI9f+bzhiZP09PXlHvk8CtUZxER/PtX5Xduhx/B/raGr1Nl3XPUl+IW6cD/67HjLYYgJx+WEaeNoVQ==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
@@ -4260,13 +4260,13 @@ projen@^0.105.33:
     fast-json-patch "^3.1.3"
     ini "^2.0.0"
     parse-conflict-json "^4.0.0"
-    properties-file "^5.0.7"
+    properties-file "^5.0.8"
     semver "^7.8.6"
     xmlbuilder2 "^4.1.0"
     yaml "^2.2.2"
     yargs "^17.7.3"
 
-properties-file@^5.0.7:
+properties-file@^5.0.8:
   version "5.0.8"
   resolved "https://registry.yarnpkg.com/properties-file/-/properties-file-5.0.8.tgz#c64e02d8026b491422b8c3e2be213140bf2c3fe6"
   integrity sha512-IF5xMPUA0skzvA7usYHIkR1i4AO85g4GhXckminamCGcC9mgeS3oHSt9d4G28S19zm+UiMLVGuT+A1hyA4eKkg==
