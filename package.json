@@ -50,12 +50,12 @@
     "jest": "^30.5.2",
     "jest-junit": "^17",
     "jsii": "~5.9.0",
-    "jsii-diff": "^1.500.0",
+    "jsii-diff": "^1.501.0",
     "jsii-docgen": "^10.5.0",
-    "jsii-pacmak": "^1.144.0",
+    "jsii-pacmak": "^1.145.0",
     "jsii-rosetta": "~5.9.0",
-    "projen": "^0.105.42",
-    "ts-jest": "^29.4.15",
+    "projen": "^0.105.47",
+    "ts-jest": "^29.4.16",
     "typescript": "~5.9.0"
   },
   "peerDependencies": {
